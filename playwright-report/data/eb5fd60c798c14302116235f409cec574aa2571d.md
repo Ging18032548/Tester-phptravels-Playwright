@@ -1,0 +1,236 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "PHPTARVELS" [ref=e6] [cursor=pointer]:
+        - /url: https://phptravels.net/
+        - img "PHPTARVELS" [ref=e7]
+      - button "menu" [ref=e9] [cursor=pointer]:
+        - generic [ref=e10]: menu
+  - generic [ref=e11]:
+    - img "Dream vacation destination" [ref=e13]
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e22]: flag
+            - text: From Country
+          - generic [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]: Select Country
+            - generic [ref=e26]: expand_more
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]: public
+            - text: To Country
+          - generic [ref=e31] [cursor=pointer]:
+            - generic [ref=e32]: Select Country
+            - generic [ref=e33]: expand_more
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: calendar_today
+            - text: Date
+          - textbox "Date" [ref=e37]: 07-04-2026
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]: description
+            - text: Visa Type
+          - generic [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]: Tourist Visa
+            - generic [ref=e45]: expand_more
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: schedule
+            - text: Processing speed
+          - generic [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]: Standard
+            - generic [ref=e52]: expand_more
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e55]: group
+            - text: Travelers
+          - generic [ref=e57] [cursor=pointer]:
+            - generic [ref=e58]: 1 Traveler
+            - generic [ref=e59]: expand_more
+        - button "search Check Visa" [ref=e61] [cursor=pointer]:
+          - generic [ref=e62]: search
+          - generic [ref=e63]: Check Visa
+  - contentinfo [ref=e64]:
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - img "PHPTARVELS" [ref=e69]
+          - paragraph [ref=e70]: Your trusted travel partner for unforgettable journeys. Discover the world with our comprehensive booking services.
+        - generic [ref=e72]:
+          - generic [ref=e73]: support_agent
+          - generic [ref=e74]:
+            - paragraph [ref=e75]: 24/7 Support
+            - paragraph [ref=e76]: Always here to help
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Support" [level=4] [ref=e79]
+          - list [ref=e80]:
+            - listitem [ref=e81]:
+              - link "chevron_right Affiliate Program" [ref=e82] [cursor=pointer]:
+                - /url: https://phptravels.net/page/affiliate-program
+                - generic [ref=e83]: chevron_right
+                - text: Affiliate Program
+            - listitem [ref=e84]:
+              - link "chevron_right Investors" [ref=e85] [cursor=pointer]:
+                - /url: https://phptravels.net/page/investors
+                - generic [ref=e86]: chevron_right
+                - text: Investors
+            - listitem [ref=e87]:
+              - link "chevron_right Careers and Jobs" [ref=e88] [cursor=pointer]:
+                - /url: https://phptravels.net/page/careers-and-jobs
+                - generic [ref=e89]: chevron_right
+                - text: Careers and Jobs
+            - listitem [ref=e90]:
+              - link "chevron_right How to Book" [ref=e91] [cursor=pointer]:
+                - /url: https://phptravels.net/page/how-to-book
+                - generic [ref=e92]: chevron_right
+                - text: How to Book
+            - listitem [ref=e93]:
+              - link "chevron_right File a Claim" [ref=e94] [cursor=pointer]:
+                - /url: https://phptravels.net/page/file-a-claim
+                - generic [ref=e95]: chevron_right
+                - text: File a Claim
+            - listitem [ref=e96]:
+              - link "chevron_right Refund Policy" [ref=e97] [cursor=pointer]:
+                - /url: https://phptravels.net/page/refund-policy
+                - generic [ref=e98]: chevron_right
+                - text: Refund Policy
+        - generic [ref=e99]:
+          - heading "Company" [level=4] [ref=e100]
+          - list [ref=e101]:
+            - listitem [ref=e102]:
+              - link "chevron_right Contact us" [ref=e103] [cursor=pointer]:
+                - /url: https://phptravels.net/page/contact-us
+                - generic [ref=e104]: chevron_right
+                - text: Contact us
+            - listitem [ref=e105]:
+              - link "chevron_right About us" [ref=e106] [cursor=pointer]:
+                - /url: https://phptravels.net/page/about-us
+                - generic [ref=e107]: chevron_right
+                - text: About us
+            - listitem [ref=e108]:
+              - link "chevron_right Cookies Policy" [ref=e109] [cursor=pointer]:
+                - /url: https://phptravels.net/page/cookies-policy
+                - generic [ref=e110]: chevron_right
+                - text: Cookies Policy
+            - listitem [ref=e111]:
+              - link "chevron_right Privacy Policy" [ref=e112] [cursor=pointer]:
+                - /url: https://phptravels.net/page/privacy-policy
+                - generic [ref=e113]: chevron_right
+                - text: Privacy Policy
+            - listitem [ref=e114]:
+              - link "chevron_right Become a Supplier" [ref=e115] [cursor=pointer]:
+                - /url: https://phptravels.net/page/become-a-supplier
+                - generic [ref=e116]: chevron_right
+                - text: Become a Supplier
+            - listitem [ref=e117]:
+              - link "chevron_right Terms of Use" [ref=e118] [cursor=pointer]:
+                - /url: https://phptravels.net/page/terms-of-use
+                - generic [ref=e119]: chevron_right
+                - text: Terms of Use
+        - generic [ref=e120]:
+          - heading "Explore" [level=4] [ref=e121]
+          - list [ref=e122]:
+            - listitem [ref=e123]:
+              - link "chevron_right Best Travel Deals" [ref=e124] [cursor=pointer]:
+                - /url: https://phptravels.net/page/best-travel-deals
+                - generic [ref=e125]: chevron_right
+                - text: Best Travel Deals
+            - listitem [ref=e126]:
+              - link "chevron_right Travel Documents" [ref=e127] [cursor=pointer]:
+                - /url: https://phptravels.net/page/travel-documents
+                - generic [ref=e128]: chevron_right
+                - text: Travel Documents
+            - listitem [ref=e129]:
+              - link "chevron_right Travel Insurance" [ref=e130] [cursor=pointer]:
+                - /url: https://phptravels.net/page/travel-insurance
+                - generic [ref=e131]: chevron_right
+                - text: Travel Insurance
+            - listitem [ref=e132]:
+              - link "chevron_right Disruption" [ref=e133] [cursor=pointer]:
+                - /url: https://phptravels.net/page/disruption
+                - generic [ref=e134]: chevron_right
+                - text: Disruption
+            - listitem [ref=e135]:
+              - link "chevron_right FAQ / Answers" [ref=e136] [cursor=pointer]:
+                - /url: https://phptravels.net/page/frequently-asked-questions
+                - generic [ref=e137]: chevron_right
+                - text: FAQ / Answers
+            - listitem [ref=e138]:
+              - link "chevron_right Accessibility" [ref=e139] [cursor=pointer]:
+                - /url: https://phptravels.net/page/accessibility
+                - generic [ref=e140]: chevron_right
+                - text: Accessibility
+      - generic [ref=e141]:
+        - heading "Get In Touch" [level=4] [ref=e142]
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - generic [ref=e145]: location_on
+            - generic [ref=e146]: 71 St, Suite 900 San Francisco, United States
+          - generic [ref=e147]:
+            - generic [ref=e148]: call
+            - link "+123456789" [ref=e149] [cursor=pointer]:
+              - /url: tel:+123456789
+          - generic [ref=e150]:
+            - generic [ref=e151]: mail
+            - link "email@agency.com" [ref=e152] [cursor=pointer]:
+              - /url: mailto:email@agency.com
+          - generic [ref=e154]:
+            - link "Facebook" [ref=e155] [cursor=pointer]:
+              - /url: https://facebook.com/phptravels
+              - img [ref=e156]
+            - link "Instagram" [ref=e158] [cursor=pointer]:
+              - /url: https://instagram.com/phptravels
+              - img [ref=e159]
+            - link "Twitter" [ref=e161] [cursor=pointer]:
+              - /url: https://twitter.com/phptravels
+              - img [ref=e162]
+            - link "YouTube" [ref=e164] [cursor=pointer]:
+              - /url: https://youtube.com/@phptravels
+              - img [ref=e165]
+            - link "LinkedIn" [ref=e167] [cursor=pointer]:
+              - /url: https://linkedin.com/company/phptravels
+              - img [ref=e168]
+    - generic [ref=e172]:
+      - generic [ref=e173]:
+        - paragraph [ref=e174]: © 2026 PHPTARVELS. All rights reserved.
+        - paragraph [ref=e175]:
+          - text: Powered by
+          - link "PHPTRAVELS" [ref=e176] [cursor=pointer]:
+            - /url: https://phptravels.com
+            - strong [ref=e177]: PHPTRAVELS
+      - generic [ref=e178]:
+        - link "shield Privacy" [ref=e179] [cursor=pointer]:
+          - /url: https://phptravels.net/page/privacy-policy
+          - generic [ref=e180]: shield
+          - text: Privacy
+        - link "description Terms" [ref=e181] [cursor=pointer]:
+          - /url: https://phptravels.net/page/terms-of-use
+          - generic [ref=e182]: description
+          - text: Terms
+        - link "cookie Cookies" [ref=e183] [cursor=pointer]:
+          - /url: https://phptravels.net/page/cookies-policy
+          - generic [ref=e184]: cookie
+          - text: Cookies
+        - link "currency_exchange Refund" [ref=e185] [cursor=pointer]:
+          - /url: https://phptravels.net/page/refund-policy
+          - generic [ref=e186]: currency_exchange
+          - text: Refund
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - generic [ref=e189]: verified_user
+          - generic [ref=e190]: SSL Secure
+        - generic [ref=e191]:
+          - generic [ref=e192]: verified
+          - generic [ref=e193]: IATA
+        - generic [ref=e194]:
+          - generic [ref=e195]: credit_card
+          - generic [ref=e196]: PCI DSS
+```

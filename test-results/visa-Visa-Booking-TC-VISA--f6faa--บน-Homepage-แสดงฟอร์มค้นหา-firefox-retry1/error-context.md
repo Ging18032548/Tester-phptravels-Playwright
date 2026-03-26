@@ -1,0 +1,1010 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "PHPTARVELS" [ref=e6] [cursor=pointer]:
+          - /url: https://phptravels.net/
+          - img "PHPTARVELS" [ref=e7]
+        - navigation [ref=e8]:
+          - button "Services expand_more" [ref=e10] [cursor=pointer]:
+            - generic [ref=e11]: Services
+            - generic [ref=e12]: expand_more
+          - button "Company expand_more" [ref=e14] [cursor=pointer]:
+            - generic [ref=e15]: Company
+            - generic [ref=e16]: expand_more
+          - link "Blogs" [ref=e17] [cursor=pointer]:
+            - /url: https://phptravels.net/page/blog
+      - generic [ref=e18]:
+        - button "language English expand_more" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: language
+          - generic [ref=e22]: English
+          - generic [ref=e23]: expand_more
+        - button "payments USD expand_more" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: payments
+          - generic [ref=e27]: USD
+          - generic [ref=e28]: expand_more
+        - link "login Login" [ref=e29] [cursor=pointer]:
+          - /url: https://phptravels.net/login
+          - generic [ref=e30]: login
+          - generic [ref=e31]: Login
+        - button "person_add Signup expand_more" [ref=e33] [cursor=pointer]:
+          - generic [ref=e34]: person_add
+          - generic [ref=e35]: Signup
+          - generic [ref=e36]: expand_more
+  - generic [ref=e37]:
+    - generic [ref=e39]:
+      - heading "Travel the way you love!" [level=1] [ref=e40]
+      - paragraph [ref=e41]: Let's help you plan your next journey the one that will leave a lifetime of memories.
+    - img "Hero" [ref=e42]
+    - generic [ref=e44]:
+      - tablist [ref=e45]:
+        - tab "hotel Stays" [ref=e46] [cursor=pointer]:
+          - generic [ref=e47]: hotel
+          - generic [ref=e48]: Stays
+        - tab "flight_takeoff Flights" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: flight_takeoff
+          - generic [ref=e51]: Flights
+        - tab "directions_car Cars" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]: directions_car
+          - generic [ref=e54]: Cars
+        - tab "explore Tours" [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: explore
+          - generic [ref=e57]: Tours
+        - tab "card_membership Visa" [ref=e58] [cursor=pointer]:
+          - generic [ref=e59]: card_membership
+          - generic [ref=e60]: Visa
+      - tabpanel [ref=e62]:
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - generic [ref=e68]:
+                - generic [ref=e69]: location_on
+                - text: Destination or Hotel Name
+              - generic [ref=e71]:
+                - generic: location_on
+                - textbox "Search By City" [ref=e72]
+            - generic [ref=e73]:
+              - generic [ref=e74]:
+                - generic [ref=e75]: calendar_today
+                - text: Check-in
+              - textbox "Check-in Date" [ref=e76]: 27-03-2026
+            - generic [ref=e77]:
+              - generic [ref=e78]:
+                - generic [ref=e79]: calendar_today
+                - text: Check-out
+              - textbox "Check-out Date" [ref=e80]: 28-03-2026
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e84]: person
+                - text: Guests & Rooms
+              - generic [ref=e86] [cursor=pointer]:
+                - generic [ref=e87]: 2 Guests, 1 Room
+                - generic [ref=e88]: expand_more
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - generic [ref=e91]: flag
+                - text: Nationality
+              - generic [ref=e93] [cursor=pointer]:
+                - generic [ref=e94]: Select Nationality
+                - generic [ref=e95]: expand_more
+            - button "search Search Hotels" [ref=e97] [cursor=pointer]:
+              - generic [ref=e98]: search
+              - generic [ref=e99]: Search Hotels
+  - generic [ref=e101]:
+    - generic [ref=e102]:
+      - heading "Featured Properties" [level=2] [ref=e103]
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - generic [ref=e106]: verified
+          - generic [ref=e107]: We price match
+        - generic [ref=e108]:
+          - generic [ref=e109]: task_alt
+          - generic [ref=e110]: Hotel Booking Guarantee
+        - generic [ref=e111]:
+          - generic [ref=e112]: workspace_premium
+          - generic [ref=e113]: Hotel Stay Guarantee
+      - generic [ref=e115]:
+        - button "Dubai" [ref=e116] [cursor=pointer]
+        - button "New York" [ref=e117] [cursor=pointer]
+        - button "Barcelona" [ref=e118] [cursor=pointer]
+        - button "Tokyo" [ref=e119] [cursor=pointer]
+        - button "Maldives" [ref=e120] [cursor=pointer]
+    - generic [ref=e121]:
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - generic [ref=e125]:
+            - generic [ref=e126]: 15% OFF
+            - generic [ref=e127]:
+              - generic [ref=e128]: location_on
+              - text: Dubai
+          - img "Burj Al Arab" [ref=e129]
+        - generic [ref=e130]:
+          - heading "Burj Al Arab" [level=3] [ref=e131]
+          - paragraph [ref=e132]:
+            - generic [ref=e133]: home
+            - generic [ref=e134]: Jumeirah Beach Road
+          - generic [ref=e135]:
+            - generic [ref=e136]:
+              - generic [ref=e137]: From
+              - generic [ref=e138]: USD 1,500.00
+            - generic [ref=e140]:
+              - img [ref=e141]
+              - generic [ref=e143]: "2.0"
+        - link [ref=e144] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/burj-al-arab/200/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e148]:
+            - generic [ref=e149]: 15% OFF
+            - generic [ref=e150]:
+              - generic [ref=e151]: location_on
+              - text: Dubai
+          - img "Atlantis The Palm" [ref=e152]
+        - generic [ref=e153]:
+          - heading "Atlantis The Palm" [level=3] [ref=e154]
+          - paragraph [ref=e155]:
+            - generic [ref=e156]: home
+            - generic [ref=e157]: Palm Jumeirah
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - generic [ref=e160]: From
+              - generic [ref=e161]: USD 450.00
+            - generic [ref=e163]:
+              - img [ref=e164]
+              - generic [ref=e166]: "5.0"
+        - link [ref=e167] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/atlantis-the-palm/201/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - generic [ref=e171]:
+            - generic [ref=e172]: 10% OFF
+            - generic [ref=e173]:
+              - generic [ref=e174]: location_on
+              - text: Dubai
+          - img "Address Downtown Dubai" [ref=e175]
+        - generic [ref=e176]:
+          - heading "Address Downtown Dubai" [level=3] [ref=e177]
+          - paragraph [ref=e178]:
+            - generic [ref=e179]: home
+            - generic [ref=e180]: Sheikh Mohammed Bin Rashed Boulevard, P.O Box 111969
+          - generic [ref=e181]:
+            - generic [ref=e182]:
+              - generic [ref=e183]: From
+              - generic [ref=e184]: USD 420.00
+            - generic [ref=e186]:
+              - img [ref=e187]
+              - generic [ref=e189]: "5.0"
+        - link [ref=e190] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/address-downtown-dubai/202/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e191]:
+        - generic [ref=e192]:
+          - generic [ref=e194]:
+            - generic [ref=e195]: 10% OFF
+            - generic [ref=e196]:
+              - generic [ref=e197]: location_on
+              - text: Dubai
+          - img "JW Marriott Marquis Dubai" [ref=e198]
+        - generic [ref=e199]:
+          - heading "JW Marriott Marquis Dubai" [level=3] [ref=e200]
+          - paragraph [ref=e201]:
+            - generic [ref=e202]: home
+            - generic [ref=e203]: Sheikh Zayed Road, Business Bay
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - generic [ref=e206]: From
+              - generic [ref=e207]: USD 350.00
+            - generic [ref=e209]:
+              - img [ref=e210]
+              - generic [ref=e212]: "5.0"
+        - link [ref=e213] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/jw-marriott-marquis-dubai/203/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e214]:
+        - generic [ref=e215]:
+          - generic [ref=e217]:
+            - generic [ref=e218]: 15% OFF
+            - generic [ref=e219]:
+              - generic [ref=e220]: location_on
+              - text: Dubai
+          - img "Waldorf Astoria Dubai" [ref=e221]
+        - generic [ref=e222]:
+          - heading "Waldorf Astoria Dubai" [level=3] [ref=e223]
+          - paragraph [ref=e224]:
+            - generic [ref=e225]: home
+            - generic [ref=e226]: Palm Jumeirah, Crescent East, Plot C-34
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - generic [ref=e229]: From
+              - generic [ref=e230]: USD 500.00
+            - generic [ref=e232]:
+              - img [ref=e233]
+              - generic [ref=e235]: "5.0"
+        - link [ref=e236] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/waldorf-astoria-dubai/204/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e237]:
+        - generic [ref=e238]:
+          - generic [ref=e240]:
+            - generic [ref=e241]: 20% OFF
+            - generic [ref=e242]:
+              - generic [ref=e243]: location_on
+              - text: Dubai
+          - img "Armani Hotel Dubai" [ref=e244]
+        - generic [ref=e245]:
+          - heading "Armani Hotel Dubai" [level=3] [ref=e246]
+          - paragraph [ref=e247]:
+            - generic [ref=e248]: home
+            - generic [ref=e249]: Burj Khalifa, Sheikh Mohamed Bin Rashid Boulevard
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - generic [ref=e252]: From
+              - generic [ref=e253]: USD 400.00
+            - generic [ref=e255]:
+              - img [ref=e256]
+              - generic [ref=e258]: "5.0"
+        - link [ref=e259] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/armani-hotel-dubai/205/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e260]:
+        - generic [ref=e261]:
+          - generic [ref=e263]:
+            - generic [ref=e264]: 20% OFF
+            - generic [ref=e265]:
+              - generic [ref=e266]: location_on
+              - text: Dubai
+          - img "Palazzo Versace Dubai" [ref=e267]
+        - generic [ref=e268]:
+          - heading "Palazzo Versace Dubai" [level=3] [ref=e269]
+          - paragraph [ref=e270]:
+            - generic [ref=e271]: home
+            - generic [ref=e272]: Jaddaf Waterfront
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - generic [ref=e275]: From
+              - generic [ref=e276]: USD 500.00
+            - generic [ref=e278]:
+              - img [ref=e279]
+              - generic [ref=e281]: "5.0"
+        - link [ref=e282] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/palazzo-versace-dubai/206/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+      - generic [ref=e283]:
+        - generic [ref=e284]:
+          - generic [ref=e286]:
+            - generic [ref=e287]: 15% OFF
+            - generic [ref=e288]:
+              - generic [ref=e289]: location_on
+              - text: Dubai
+          - img "One&Only The Palm Dubai" [ref=e290]
+        - generic [ref=e291]:
+          - heading "One&Only The Palm Dubai" [level=3] [ref=e292]
+          - paragraph [ref=e293]:
+            - generic [ref=e294]: home
+            - generic [ref=e295]: Palm Jumeirah
+          - generic [ref=e296]:
+            - generic [ref=e297]:
+              - generic [ref=e298]: From
+              - generic [ref=e299]: USD 800.00
+            - generic [ref=e301]:
+              - img [ref=e302]
+              - generic [ref=e304]: "5.0"
+        - link [ref=e305] [cursor=pointer]:
+          - /url: https://phptravels.net/stay/oneonly-the-palm-dubai/207/hotels/_/27-03-2026/28-03-2026/NULL/1/2-0
+  - generic [ref=e307]:
+    - generic [ref=e308]:
+      - heading "Featured Flights" [level=2] [ref=e309]
+      - paragraph [ref=e310]: These alluring destinations are picked just for you
+    - generic [ref=e311]:
+      - link "CDG flight BCN Paris airlines Air France Barcelona calendar_today One Way from USD 180" [ref=e312] [cursor=pointer]:
+        - /url: https://phptravels.net/flights/cdg/bcn/oneway/economy/31-03-2026/1/0/0
+        - generic [ref=e314]:
+          - generic [ref=e315]:
+            - generic [ref=e316]: CDG
+            - generic [ref=e319]: flight
+            - generic [ref=e321]: BCN
+          - generic [ref=e322]:
+            - paragraph [ref=e324]: Paris
+            - paragraph [ref=e326]:
+              - generic [ref=e327]: airlines
+              - text: Air France
+            - paragraph [ref=e329]: Barcelona
+          - generic [ref=e330]:
+            - generic [ref=e331]:
+              - generic [ref=e332]: calendar_today
+              - text: One Way
+            - generic [ref=e333]: from USD 180
+      - link "DXB flight LHR Dubai airlines Emirates London calendar_today One Way from USD 650" [ref=e334] [cursor=pointer]:
+        - /url: https://phptravels.net/flights/dxb/lhr/oneway/economy/10-03-2026/1/0/0
+        - generic [ref=e336]:
+          - generic [ref=e337]:
+            - generic [ref=e338]: DXB
+            - generic [ref=e341]: flight
+            - generic [ref=e343]: LHR
+          - generic [ref=e344]:
+            - paragraph [ref=e346]: Dubai
+            - paragraph [ref=e348]:
+              - generic [ref=e349]: airlines
+              - text: Emirates
+            - paragraph [ref=e351]: London
+          - generic [ref=e352]:
+            - generic [ref=e353]:
+              - generic [ref=e354]: calendar_today
+              - text: One Way
+            - generic [ref=e355]: from USD 650
+      - link "LHR flight JFK London airlines British Airways New York calendar_today One Way from USD 780" [ref=e356] [cursor=pointer]:
+        - /url: https://phptravels.net/flights/lhr/jfk/oneway/economy/13-03-2026/1/0/0
+        - generic [ref=e358]:
+          - generic [ref=e359]:
+            - generic [ref=e360]: LHR
+            - generic [ref=e363]: flight
+            - generic [ref=e365]: JFK
+          - generic [ref=e366]:
+            - paragraph [ref=e368]: London
+            - paragraph [ref=e370]:
+              - generic [ref=e371]: airlines
+              - text: British Airways
+            - paragraph [ref=e373]: New York
+          - generic [ref=e374]:
+            - generic [ref=e375]:
+              - generic [ref=e376]: calendar_today
+              - text: One Way
+            - generic [ref=e377]: from USD 780
+      - link "DIA flight SIN Doha airlines Qatar Airways Singapore calendar_today One Way from USD 590" [ref=e378] [cursor=pointer]:
+        - /url: https://phptravels.net/flights/dia/sin/oneway/economy/16-03-2026/1/0/0
+        - generic [ref=e380]:
+          - generic [ref=e381]:
+            - generic [ref=e382]: DIA
+            - generic [ref=e385]: flight
+            - generic [ref=e387]: SIN
+          - generic [ref=e388]:
+            - paragraph [ref=e390]: Doha
+            - paragraph [ref=e392]:
+              - generic [ref=e393]: airlines
+              - text: Qatar Airways
+            - paragraph [ref=e395]: Singapore
+          - generic [ref=e396]:
+            - generic [ref=e397]:
+              - generic [ref=e398]: calendar_today
+              - text: One Way
+            - generic [ref=e399]: from USD 590
+      - link "SIN flight SYD Singapore airlines Singapore Airlines Sydney calendar_today One Way from USD 520" [ref=e400] [cursor=pointer]:
+        - /url: https://phptravels.net/flights/sin/syd/oneway/economy/19-03-2026/1/0/0
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - generic [ref=e404]: SIN
+            - generic [ref=e407]: flight
+            - generic [ref=e409]: SYD
+          - generic [ref=e410]:
+            - paragraph [ref=e412]: Singapore
+            - paragraph [ref=e414]:
+              - generic [ref=e415]: airlines
+              - text: Singapore Airlines
+            - paragraph [ref=e417]: Sydney
+          - generic [ref=e418]:
+            - generic [ref=e419]:
+              - generic [ref=e420]: calendar_today
+              - text: One Way
+            - generic [ref=e421]: from USD 520
+      - link "IST flight CDG Istanbul airlines Turkish Airlines Paris calendar_today One Way from USD 280" [ref=e422] [cursor=pointer]:
+        - /url: https://phptravels.net/flights/ist/cdg/oneway/economy/22-03-2026/1/0/0
+        - generic [ref=e424]:
+          - generic [ref=e425]:
+            - generic [ref=e426]: IST
+            - generic [ref=e429]: flight
+            - generic [ref=e431]: CDG
+          - generic [ref=e432]:
+            - paragraph [ref=e434]: Istanbul
+            - paragraph [ref=e436]:
+              - generic [ref=e437]: airlines
+              - text: Turkish Airlines
+            - paragraph [ref=e439]: Paris
+          - generic [ref=e440]:
+            - generic [ref=e441]:
+              - generic [ref=e442]: calendar_today
+              - text: One Way
+            - generic [ref=e443]: from USD 280
+  - generic [ref=e445]:
+    - generic [ref=e446]:
+      - heading "Featured Cars" [level=2] [ref=e448]
+      - generic [ref=e449]:
+        - generic [ref=e450]:
+          - generic [ref=e451]: verified
+          - generic [ref=e452]: Verified Cars
+        - generic [ref=e453]:
+          - generic [ref=e454]: task_alt
+          - generic [ref=e455]: Instant Confirmation
+        - generic [ref=e456]:
+          - generic [ref=e457]: workspace_premium
+          - generic [ref=e458]: Best Price Guaranteed
+      - generic [ref=e460]:
+        - button "Dubai" [ref=e461] [cursor=pointer]
+        - button "London" [ref=e462] [cursor=pointer]
+        - button "Paris" [ref=e463] [cursor=pointer]
+        - button "Barcelona" [ref=e464] [cursor=pointer]
+        - button "Bangkok" [ref=e465] [cursor=pointer]
+        - button "Rome" [ref=e466] [cursor=pointer]
+        - button "Antalya" [ref=e467] [cursor=pointer]
+        - button "Kuala Lumpur" [ref=e468] [cursor=pointer]
+    - generic [ref=e469]:
+      - generic [ref=e470] [cursor=pointer]:
+        - generic [ref=e471]:
+          - generic [ref=e474]:
+            - generic [ref=e475]: location_on
+            - text: Dubai
+          - img "Mazda 6 or similar" [ref=e476]
+        - generic [ref=e477]:
+          - generic [ref=e478]: Refundable
+          - generic [ref=e479]:
+            - heading "Mazda 6 or similar" [level=3] [ref=e480]
+            - generic [ref=e481]:
+              - generic [ref=e482]: star
+              - generic [ref=e483]: "4.6"
+          - paragraph [ref=e484]: Mazda 6 or similar 2024
+          - generic [ref=e485]:
+            - generic [ref=e486]:
+              - generic [ref=e487]: person
+              - generic [ref=e488]: 5 Seats
+            - generic [ref=e489]:
+              - generic [ref=e490]: settings
+              - generic [ref=e491]: Automatic
+            - generic [ref=e492]:
+              - generic [ref=e493]: work
+              - generic [ref=e494]: 5 Bags
+            - generic [ref=e495]:
+              - generic [ref=e496]: local_gas_station
+              - generic [ref=e497]: Unspecified
+          - generic [ref=e498]:
+            - generic [ref=e499]:
+              - generic [ref=e500]: Daily Rate
+              - generic [ref=e502]: USD 43.57
+            - generic [ref=e503]:
+              - text: Book Now
+              - generic [ref=e504]: arrow_forward
+      - generic [ref=e505] [cursor=pointer]:
+        - generic [ref=e506]:
+          - generic [ref=e509]:
+            - generic [ref=e510]: location_on
+            - text: Dubai
+          - img "Dodge Charger or similar" [ref=e511]
+        - generic [ref=e512]:
+          - generic [ref=e513]: Refundable
+          - generic [ref=e514]:
+            - heading "Dodge Charger or similar" [level=3] [ref=e515]
+            - generic [ref=e516]:
+              - generic [ref=e517]: star
+              - generic [ref=e518]: "4.1"
+          - paragraph [ref=e519]: Dodge Charger or similar 2024
+          - generic [ref=e520]:
+            - generic [ref=e521]:
+              - generic [ref=e522]: person
+              - generic [ref=e523]: 4 Seats
+            - generic [ref=e524]:
+              - generic [ref=e525]: settings
+              - generic [ref=e526]: Automatic
+            - generic [ref=e527]:
+              - generic [ref=e528]: work
+              - generic [ref=e529]: 3 Bags
+            - generic [ref=e530]:
+              - generic [ref=e531]: local_gas_station
+              - generic [ref=e532]: Unspecified
+          - generic [ref=e533]:
+            - generic [ref=e534]:
+              - generic [ref=e535]: Daily Rate
+              - generic [ref=e537]: USD 89.18
+            - generic [ref=e538]:
+              - text: Book Now
+              - generic [ref=e539]: arrow_forward
+      - generic [ref=e540] [cursor=pointer]:
+        - generic [ref=e541]:
+          - generic [ref=e544]:
+            - generic [ref=e545]: location_on
+            - text: Dubai
+          - img "Volkswagen Golf GTI or similar" [ref=e546]
+        - generic [ref=e547]:
+          - generic [ref=e548]: Refundable
+          - generic [ref=e549]:
+            - heading "Volkswagen Golf GTI or similar" [level=3] [ref=e550]
+            - generic [ref=e551]:
+              - generic [ref=e552]: star
+              - generic [ref=e553]: "4.5"
+          - paragraph [ref=e554]: Volkswagen Golf GTI or similar 2024
+          - generic [ref=e555]:
+            - generic [ref=e556]:
+              - generic [ref=e557]: person
+              - generic [ref=e558]: 5 Seats
+            - generic [ref=e559]:
+              - generic [ref=e560]: settings
+              - generic [ref=e561]: Automatic
+            - generic [ref=e562]:
+              - generic [ref=e563]: work
+              - generic [ref=e564]: 3 Bags
+            - generic [ref=e565]:
+              - generic [ref=e566]: local_gas_station
+              - generic [ref=e567]: Unspecified
+          - generic [ref=e568]:
+            - generic [ref=e569]:
+              - generic [ref=e570]: Daily Rate
+              - generic [ref=e572]: USD 100.75
+            - generic [ref=e573]:
+              - text: Book Now
+              - generic [ref=e574]: arrow_forward
+      - generic [ref=e575] [cursor=pointer]:
+        - generic [ref=e576]:
+          - generic [ref=e579]:
+            - generic [ref=e580]: location_on
+            - text: Dubai
+          - img "Mini Cooper or similar" [ref=e581]
+        - generic [ref=e582]:
+          - generic [ref=e583]: Refundable
+          - generic [ref=e584]:
+            - heading "Mini Cooper or similar" [level=3] [ref=e585]
+            - generic [ref=e586]:
+              - generic [ref=e587]: star
+              - generic [ref=e588]: "4.2"
+          - paragraph [ref=e589]: Mini Cooper or similar 2024
+          - generic [ref=e590]:
+            - generic [ref=e591]:
+              - generic [ref=e592]: person
+              - generic [ref=e593]: 4 Seats
+            - generic [ref=e594]:
+              - generic [ref=e595]: settings
+              - generic [ref=e596]: Automatic
+            - generic [ref=e597]:
+              - generic [ref=e598]: work
+              - generic [ref=e599]: 2 Bags
+            - generic [ref=e600]:
+              - generic [ref=e601]: local_gas_station
+              - generic [ref=e602]: Unspecified
+          - generic [ref=e603]:
+            - generic [ref=e604]:
+              - generic [ref=e605]: Daily Rate
+              - generic [ref=e607]: USD 107.90
+            - generic [ref=e608]:
+              - text: Book Now
+              - generic [ref=e609]: arrow_forward
+  - generic [ref=e611]:
+    - generic [ref=e612]:
+      - heading "Popular Tours" [level=2] [ref=e613]
+      - generic [ref=e614]:
+        - generic [ref=e615]:
+          - generic [ref=e616]: verified
+          - generic [ref=e617]: We price match
+        - generic [ref=e618]:
+          - generic [ref=e619]: task_alt
+          - generic [ref=e620]: Tour Booking Guarantee
+        - generic [ref=e621]:
+          - generic [ref=e622]: workspace_premium
+          - generic [ref=e623]: Tour Quality Guarantee
+      - generic [ref=e625]:
+        - button "Dubai" [ref=e626] [cursor=pointer]
+        - button "New York" [ref=e627] [cursor=pointer]
+        - button "Barcelona" [ref=e628] [cursor=pointer]
+        - button "Tokyo" [ref=e629] [cursor=pointer]
+        - button "Maldives" [ref=e630] [cursor=pointer]
+        - button "Paris" [ref=e631] [cursor=pointer]
+        - button "London" [ref=e632] [cursor=pointer]
+        - button "Rome" [ref=e633] [cursor=pointer]
+    - generic [ref=e634]:
+      - generic [ref=e635]:
+        - generic [ref=e636]:
+          - generic [ref=e638]:
+            - generic [ref=e639]: 10.00% OFF
+            - generic [ref=e640]:
+              - generic [ref=e641]: location_on
+              - text: Dubai
+          - 'img "Dubai: Skip-The-Line Ticket to Dubai Miracle Garden" [ref=e642]'
+        - generic [ref=e643]:
+          - 'heading "Dubai: Skip-The-Line Ticket to Dubai Miracle Garden" [level=3] [ref=e644]'
+          - generic [ref=e645]:
+            - generic [ref=e646]: schedule
+            - generic [ref=e647]: 2 Days / 1 Night
+          - generic [ref=e648]:
+            - generic [ref=e649]:
+              - generic [ref=e650]: From
+              - generic [ref=e651]:
+                - generic [ref=e652]: $ 144
+                - generic [ref=e653]: /Person
+            - generic [ref=e655]:
+              - img [ref=e656]
+              - generic [ref=e657]: "5.0"
+        - link [ref=e658] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/dubai-skip-the-line-ticket-to-dubai-miracle-garden/100/tours/27-03-2026/2/2-0
+      - generic [ref=e659]:
+        - generic [ref=e660]:
+          - generic [ref=e662]:
+            - generic [ref=e663]: 15.00% OFF
+            - generic [ref=e664]:
+              - generic [ref=e665]: location_on
+              - text: Dubai
+          - img "Private Dubai Airport Transfer DXB to Dubai City" [ref=e666]
+        - generic [ref=e667]:
+          - heading "Private Dubai Airport Transfer DXB to Dubai City" [level=3] [ref=e668]
+          - generic [ref=e669]:
+            - generic [ref=e670]: schedule
+            - generic [ref=e671]: 4 Days / 3 Nights
+          - generic [ref=e672]:
+            - generic [ref=e673]:
+              - generic [ref=e674]: From
+              - generic [ref=e675]:
+                - generic [ref=e676]: $ 271
+                - generic [ref=e677]: /Person
+            - generic [ref=e679]:
+              - img [ref=e680]
+              - generic [ref=e681]: "5.0"
+        - link [ref=e682] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/private-dubai-airport-transfer-dxb-to-dubai-city/101/tours/27-03-2026/4/2-0
+      - generic [ref=e683]:
+        - generic [ref=e684]:
+          - generic [ref=e686]:
+            - generic [ref=e687]: 23.00% OFF
+            - generic [ref=e688]:
+              - generic [ref=e689]: location_on
+              - text: Dubai
+          - img "Dubai Frame" [ref=e690]
+        - generic [ref=e691]:
+          - heading "Dubai Frame" [level=3] [ref=e692]
+          - generic [ref=e693]:
+            - generic [ref=e694]: schedule
+            - generic [ref=e695]: 2 Days / 1 Night
+          - generic [ref=e696]:
+            - generic [ref=e697]:
+              - generic [ref=e698]: From
+              - generic [ref=e699]:
+                - generic [ref=e700]: $ 433
+                - generic [ref=e701]: /Person
+            - generic [ref=e703]:
+              - img [ref=e704]
+              - generic [ref=e705]: "5.0"
+        - link [ref=e706] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/dubai-frame/102/tours/27-03-2026/2/2-0
+      - generic [ref=e707]:
+        - generic [ref=e708]:
+          - generic [ref=e710]:
+            - generic [ref=e711]: 24.00% OFF
+            - generic [ref=e712]:
+              - generic [ref=e713]: location_on
+              - text: Dubai
+          - img "Ain Dubai Dubai Eye" [ref=e714]
+        - generic [ref=e715]:
+          - heading "Ain Dubai Dubai Eye" [level=3] [ref=e716]
+          - generic [ref=e717]:
+            - generic [ref=e718]: schedule
+            - generic [ref=e719]: 3 Days / 2 Nights
+          - generic [ref=e720]:
+            - generic [ref=e721]:
+              - generic [ref=e722]: From
+              - generic [ref=e723]:
+                - generic [ref=e724]: $ 288
+                - generic [ref=e725]: /Person
+            - generic [ref=e727]:
+              - img [ref=e728]
+              - generic [ref=e729]: "5.0"
+        - link [ref=e730] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/ain-dubai-dubai-eye/103/tours/27-03-2026/3/2-0
+      - generic [ref=e731]:
+        - generic [ref=e732]:
+          - generic [ref=e734]:
+            - generic [ref=e735]: 13.00% OFF
+            - generic [ref=e736]:
+              - generic [ref=e737]: location_on
+              - text: Dubai
+          - 'img "Dubai City Tour: Experience Top Attractions of Dubai" [ref=e738]'
+        - generic [ref=e739]:
+          - 'heading "Dubai City Tour: Experience Top Attractions of Dubai" [level=3] [ref=e740]'
+          - generic [ref=e741]:
+            - generic [ref=e742]: schedule
+            - generic [ref=e743]: 4 Days / 3 Nights
+          - generic [ref=e744]:
+            - generic [ref=e745]:
+              - generic [ref=e746]: From
+              - generic [ref=e747]:
+                - generic [ref=e748]: $ 601
+                - generic [ref=e749]: /Person
+            - generic [ref=e751]:
+              - img [ref=e752]
+              - generic [ref=e753]: "5.0"
+        - link [ref=e754] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/dubai-city-tour-experience-top-attractions-of-dubai/104/tours/27-03-2026/4/2-0
+      - generic [ref=e755]:
+        - generic [ref=e756]:
+          - generic [ref=e758]:
+            - generic [ref=e759]: 22.00% OFF
+            - generic [ref=e760]:
+              - generic [ref=e761]: location_on
+              - text: Dubai
+          - img "Ski Dubai" [ref=e762]
+        - generic [ref=e763]:
+          - heading "Ski Dubai" [level=3] [ref=e764]
+          - generic [ref=e765]:
+            - generic [ref=e766]: schedule
+            - generic [ref=e767]: 7 Days / 6 Nights
+          - generic [ref=e768]:
+            - generic [ref=e769]:
+              - generic [ref=e770]: From
+              - generic [ref=e771]:
+                - generic [ref=e772]: $ 731
+                - generic [ref=e773]: /Person
+            - generic [ref=e775]:
+              - img [ref=e776]
+              - generic [ref=e777]: "5.0"
+        - link [ref=e778] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/ski-dubai/105/tours/27-03-2026/7/2-0
+      - generic [ref=e779]:
+        - generic [ref=e780]:
+          - generic [ref=e782]:
+            - generic [ref=e783]: 15.00% OFF
+            - generic [ref=e784]:
+              - generic [ref=e785]: location_on
+              - text: Dubai
+          - 'img "Dubai City Tour : Explore Old & Modern Dubai" [ref=e786]'
+        - generic [ref=e787]:
+          - 'heading "Dubai City Tour : Explore Old & Modern Dubai" [level=3] [ref=e788]'
+          - generic [ref=e789]:
+            - generic [ref=e790]: schedule
+            - generic [ref=e791]: 6 Days / 5 Nights
+          - generic [ref=e792]:
+            - generic [ref=e793]:
+              - generic [ref=e794]: From
+              - generic [ref=e795]:
+                - generic [ref=e796]: $ 345
+                - generic [ref=e797]: /Person
+            - generic [ref=e799]:
+              - img [ref=e800]
+              - generic [ref=e801]: "5.0"
+        - link [ref=e802] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/dubai-city-tour-explore-old-modern-dubai/106/tours/27-03-2026/6/2-0
+      - generic [ref=e803]:
+        - generic [ref=e804]:
+          - generic [ref=e806]:
+            - generic [ref=e807]: 8.00% OFF
+            - generic [ref=e808]:
+              - generic [ref=e809]: location_on
+              - text: Dubai
+          - 'img "Dubai Private Transfer: Cruise Port to Dubai Hotel" [ref=e810]'
+        - generic [ref=e811]:
+          - 'heading "Dubai Private Transfer: Cruise Port to Dubai Hotel" [level=3] [ref=e812]'
+          - generic [ref=e813]:
+            - generic [ref=e814]: schedule
+            - generic [ref=e815]: 3 Days / 2 Nights
+          - generic [ref=e816]:
+            - generic [ref=e817]:
+              - generic [ref=e818]: From
+              - generic [ref=e819]:
+                - generic [ref=e820]: $ 257
+                - generic [ref=e821]: /Person
+            - generic [ref=e823]:
+              - img [ref=e824]
+              - generic [ref=e825]: "5.0"
+        - link [ref=e826] [cursor=pointer]:
+          - /url: https://phptravels.net/tour/dubai-private-transfer-cruise-port-to-dubai-hotel/107/tours/27-03-2026/3/2-0
+  - generic [ref=e828]:
+    - generic [ref=e829]:
+      - heading "Featured Blogs" [level=2] [ref=e831]
+      - link "View All arrow_forward" [ref=e832] [cursor=pointer]:
+        - /url: https://phptravels.net/blog
+        - text: View All
+        - generic [ref=e833]: arrow_forward
+    - generic [ref=e834]:
+      - 'link "Sustainable Travel: How to Reduce Your Carbon Footprint Travel Tips Sustainable Travel: How to Reduce Your Carbon Footprint Feb 17, 2026" [ref=e835] [cursor=pointer]':
+        - /url: https://phptravels.net/blog/sustainable-travel-reduce-carbon-footprint
+        - 'img "Sustainable Travel: How to Reduce Your Carbon Footprint" [ref=e837]'
+        - generic [ref=e838]:
+          - text: Travel Tips
+          - 'heading "Sustainable Travel: How to Reduce Your Carbon Footprint" [level=3] [ref=e839]'
+          - text: Feb 17, 2026
+      - link "A Food Lover Guide to Istanbul Food & Dining A Food Lover Guide to Istanbul Feb 7, 2026" [ref=e840] [cursor=pointer]:
+        - /url: https://phptravels.net/blog/food-lovers-guide-istanbul
+        - img "A Food Lover Guide to Istanbul" [ref=e842]
+        - generic [ref=e843]:
+          - text: Food & Dining
+          - heading "A Food Lover Guide to Istanbul" [level=3] [ref=e844]
+          - text: Feb 7, 2026
+      - link "The Most Stunning Hiking Trails in the World Adventure Tours The Most Stunning Hiking Trails in the World Jan 28, 2026" [ref=e845] [cursor=pointer]:
+        - /url: https://phptravels.net/blog/worlds-most-stunning-hiking-trails
+        - img "The Most Stunning Hiking Trails in the World" [ref=e847]
+        - generic [ref=e848]:
+          - text: Adventure Tours
+          - heading "The Most Stunning Hiking Trails in the World" [level=3] [ref=e849]
+          - text: Jan 28, 2026
+      - link "How to Plan Your First Solo Trip Travel Tips How to Plan Your First Solo Trip Jan 18, 2026" [ref=e850] [cursor=pointer]:
+        - /url: https://phptravels.net/blog/how-to-plan-your-first-solo-trip
+        - img "How to Plan Your First Solo Trip" [ref=e852]
+        - generic [ref=e853]:
+          - text: Travel Tips
+          - heading "How to Plan Your First Solo Trip" [level=3] [ref=e854]
+          - text: Jan 18, 2026
+  - generic [ref=e856]:
+    - img "Mobile Apps" [ref=e858]
+    - generic [ref=e860]:
+      - heading "Travel on the go with our app" [level=1] [ref=e861]
+      - paragraph [ref=e862]: Book from your phone anytime, anywhere.
+      - generic [ref=e863]:
+        - link "Download on the App Store" [ref=e864] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/phptravels/id1018217005
+          - img [ref=e865]
+          - generic [ref=e867]:
+            - generic [ref=e868]: Download on the
+            - generic [ref=e869]: App Store
+        - link "Get it on Google Play" [ref=e870] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.phptravelsnative
+          - img [ref=e871]
+          - generic [ref=e873]:
+            - generic [ref=e874]: Get it on
+            - generic [ref=e875]: Google Play
+  - contentinfo [ref=e876]:
+    - generic [ref=e878]:
+      - generic [ref=e879]:
+        - generic [ref=e880]:
+          - img "PHPTARVELS" [ref=e881]
+          - paragraph [ref=e882]: Your trusted travel partner for unforgettable journeys. Discover the world with our comprehensive booking services.
+        - generic [ref=e884]:
+          - generic [ref=e885]: support_agent
+          - generic [ref=e886]:
+            - paragraph [ref=e887]: 24/7 Support
+            - paragraph [ref=e888]: Always here to help
+      - generic [ref=e889]:
+        - generic [ref=e890]:
+          - heading "Support" [level=4] [ref=e891]
+          - list [ref=e892]:
+            - listitem [ref=e893]:
+              - link "chevron_right Affiliate Program" [ref=e894] [cursor=pointer]:
+                - /url: https://phptravels.net/page/affiliate-program
+                - generic [ref=e895]: chevron_right
+                - text: Affiliate Program
+            - listitem [ref=e896]:
+              - link "chevron_right Investors" [ref=e897] [cursor=pointer]:
+                - /url: https://phptravels.net/page/investors
+                - generic [ref=e898]: chevron_right
+                - text: Investors
+            - listitem [ref=e899]:
+              - link "chevron_right Careers and Jobs" [ref=e900] [cursor=pointer]:
+                - /url: https://phptravels.net/page/careers-and-jobs
+                - generic [ref=e901]: chevron_right
+                - text: Careers and Jobs
+            - listitem [ref=e902]:
+              - link "chevron_right How to Book" [ref=e903] [cursor=pointer]:
+                - /url: https://phptravels.net/page/how-to-book
+                - generic [ref=e904]: chevron_right
+                - text: How to Book
+            - listitem [ref=e905]:
+              - link "chevron_right File a Claim" [ref=e906] [cursor=pointer]:
+                - /url: https://phptravels.net/page/file-a-claim
+                - generic [ref=e907]: chevron_right
+                - text: File a Claim
+            - listitem [ref=e908]:
+              - link "chevron_right Refund Policy" [ref=e909] [cursor=pointer]:
+                - /url: https://phptravels.net/page/refund-policy
+                - generic [ref=e910]: chevron_right
+                - text: Refund Policy
+        - generic [ref=e911]:
+          - heading "Company" [level=4] [ref=e912]
+          - list [ref=e913]:
+            - listitem [ref=e914]:
+              - link "chevron_right Contact us" [ref=e915] [cursor=pointer]:
+                - /url: https://phptravels.net/page/contact-us
+                - generic [ref=e916]: chevron_right
+                - text: Contact us
+            - listitem [ref=e917]:
+              - link "chevron_right About us" [ref=e918] [cursor=pointer]:
+                - /url: https://phptravels.net/page/about-us
+                - generic [ref=e919]: chevron_right
+                - text: About us
+            - listitem [ref=e920]:
+              - link "chevron_right Cookies Policy" [ref=e921] [cursor=pointer]:
+                - /url: https://phptravels.net/page/cookies-policy
+                - generic [ref=e922]: chevron_right
+                - text: Cookies Policy
+            - listitem [ref=e923]:
+              - link "chevron_right Privacy Policy" [ref=e924] [cursor=pointer]:
+                - /url: https://phptravels.net/page/privacy-policy
+                - generic [ref=e925]: chevron_right
+                - text: Privacy Policy
+            - listitem [ref=e926]:
+              - link "chevron_right Become a Supplier" [ref=e927] [cursor=pointer]:
+                - /url: https://phptravels.net/page/become-a-supplier
+                - generic [ref=e928]: chevron_right
+                - text: Become a Supplier
+            - listitem [ref=e929]:
+              - link "chevron_right Terms of Use" [ref=e930] [cursor=pointer]:
+                - /url: https://phptravels.net/page/terms-of-use
+                - generic [ref=e931]: chevron_right
+                - text: Terms of Use
+        - generic [ref=e932]:
+          - heading "Explore" [level=4] [ref=e933]
+          - list [ref=e934]:
+            - listitem [ref=e935]:
+              - link "chevron_right Best Travel Deals" [ref=e936] [cursor=pointer]:
+                - /url: https://phptravels.net/page/best-travel-deals
+                - generic [ref=e937]: chevron_right
+                - text: Best Travel Deals
+            - listitem [ref=e938]:
+              - link "chevron_right Travel Documents" [ref=e939] [cursor=pointer]:
+                - /url: https://phptravels.net/page/travel-documents
+                - generic [ref=e940]: chevron_right
+                - text: Travel Documents
+            - listitem [ref=e941]:
+              - link "chevron_right Travel Insurance" [ref=e942] [cursor=pointer]:
+                - /url: https://phptravels.net/page/travel-insurance
+                - generic [ref=e943]: chevron_right
+                - text: Travel Insurance
+            - listitem [ref=e944]:
+              - link "chevron_right Disruption" [ref=e945] [cursor=pointer]:
+                - /url: https://phptravels.net/page/disruption
+                - generic [ref=e946]: chevron_right
+                - text: Disruption
+            - listitem [ref=e947]:
+              - link "chevron_right FAQ / Answers" [ref=e948] [cursor=pointer]:
+                - /url: https://phptravels.net/page/frequently-asked-questions
+                - generic [ref=e949]: chevron_right
+                - text: FAQ / Answers
+            - listitem [ref=e950]:
+              - link "chevron_right Accessibility" [ref=e951] [cursor=pointer]:
+                - /url: https://phptravels.net/page/accessibility
+                - generic [ref=e952]: chevron_right
+                - text: Accessibility
+      - generic [ref=e953]:
+        - heading "Get In Touch" [level=4] [ref=e954]
+        - generic [ref=e955]:
+          - generic [ref=e956]:
+            - generic [ref=e957]: location_on
+            - generic [ref=e958]: 71 St, Suite 900 San Francisco, United States
+          - generic [ref=e959]:
+            - generic [ref=e960]: call
+            - link "+123456789" [ref=e961] [cursor=pointer]:
+              - /url: tel:+123456789
+          - generic [ref=e962]:
+            - generic [ref=e963]: mail
+            - link "email@agency.com" [ref=e964] [cursor=pointer]:
+              - /url: mailto:email@agency.com
+          - generic [ref=e966]:
+            - link "Facebook" [ref=e967] [cursor=pointer]:
+              - /url: https://facebook.com/phptravels
+              - img [ref=e968]
+            - link "Instagram" [ref=e970] [cursor=pointer]:
+              - /url: https://instagram.com/phptravels
+              - img [ref=e971]
+            - link "Twitter" [ref=e973] [cursor=pointer]:
+              - /url: https://twitter.com/phptravels
+              - img [ref=e974]
+            - link "YouTube" [ref=e976] [cursor=pointer]:
+              - /url: https://youtube.com/@phptravels
+              - img [ref=e977]
+            - link "LinkedIn" [ref=e979] [cursor=pointer]:
+              - /url: https://linkedin.com/company/phptravels
+              - img [ref=e980]
+    - generic [ref=e984]:
+      - generic [ref=e985]:
+        - paragraph [ref=e986]: © 2026 PHPTARVELS. All rights reserved.
+        - paragraph [ref=e987]:
+          - text: Powered by
+          - link "PHPTRAVELS" [ref=e988] [cursor=pointer]:
+            - /url: https://phptravels.com
+            - strong [ref=e989]: PHPTRAVELS
+      - generic [ref=e990]:
+        - link "shield Privacy" [ref=e991] [cursor=pointer]:
+          - /url: https://phptravels.net/page/privacy-policy
+          - generic [ref=e992]: shield
+          - text: Privacy
+        - link "description Terms" [ref=e993] [cursor=pointer]:
+          - /url: https://phptravels.net/page/terms-of-use
+          - generic [ref=e994]: description
+          - text: Terms
+        - link "cookie Cookies" [ref=e995] [cursor=pointer]:
+          - /url: https://phptravels.net/page/cookies-policy
+          - generic [ref=e996]: cookie
+          - text: Cookies
+        - link "currency_exchange Refund" [ref=e997] [cursor=pointer]:
+          - /url: https://phptravels.net/page/refund-policy
+          - generic [ref=e998]: currency_exchange
+          - text: Refund
+      - generic [ref=e999]:
+        - generic [ref=e1000]:
+          - generic [ref=e1001]: verified_user
+          - generic [ref=e1002]: SSL Secure
+        - generic [ref=e1003]:
+          - generic [ref=e1004]: verified
+          - generic [ref=e1005]: IATA
+        - generic [ref=e1006]:
+          - generic [ref=e1007]: credit_card
+          - generic [ref=e1008]: PCI DSS
+```
